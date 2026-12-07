@@ -1,3 +1,8 @@
 a.out
 /bin
 DS_Store
+.zig-cache/
+zig-out/
+zig-pkg/
+*.o
+input.txt
