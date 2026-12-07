@@ -60,5 +60,9 @@ pub fn main(init: std.process.Init) !void {
         }
     }
 
-    std.debug.print("{}\n", .{items[0].number * items[1].number * items[2].number});
+    std.debug.print(
+        "most {}\n",
+        .{items[0].number * items[1].number * items[2].number},
+    );
+    std.debug.print("least {}\n", .{items[items.len - 1].number * items[items.len - 2].number * items[items.len - 3].number});
 }
